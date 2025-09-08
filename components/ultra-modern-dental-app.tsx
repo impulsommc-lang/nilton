@@ -393,6 +393,34 @@ export function UltraModernDentalApp() {
                   <p className="text-muted-foreground text-lg">Selecciona los tratamientos que te interesan</p>
                 </div>
 
+                <div className="confidence-badge p-6 rounded-2xl border-2 border-primary/20 bg-gradient-to-r from-primary/5 to-accent/5">
+                  <div className="flex items-center justify-center gap-4 mb-4">
+                    <div className="medical-icon w-12 h-12 rounded-xl shadow-md">
+                      <CheckCircle className="w-6 h-6" />
+                    </div>
+                    <h3 className="text-xl font-bold text-primary">Planes de Pago Disponibles</h3>
+                  </div>
+                  <div className="text-center space-y-2">
+                    <p className="text-foreground font-semibold text-lg">
+                      Ofrecemos facilidades de pago para todos nuestros tratamientos
+                    </p>
+                    <div className="flex flex-wrap justify-center gap-4 text-sm font-medium text-muted-foreground">
+                      <span className="flex items-center gap-2">
+                        <CheckCircle className="w-4 h-4 text-primary" />
+                        Cuotas sin intereses
+                      </span>
+                      <span className="flex items-center gap-2">
+                        <CheckCircle className="w-4 h-4 text-primary" />
+                        Planes personalizados
+                      </span>
+                      <span className="flex items-center gap-2">
+                        <CheckCircle className="w-4 h-4 text-primary" />
+                        Consulta gratuita
+                      </span>
+                    </div>
+                  </div>
+                </div>
+
                 <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4 sm:gap-6">
                   {serviciosDisponibles.map((servicio) => (
                     <Label
